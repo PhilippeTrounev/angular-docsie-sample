@@ -1,0 +1,23 @@
+<nav>
+  <div class="container">
+    <a routerLink="/" class="logo">
+      <h1>Docsie Angular Examples</h1>
+    </a>
+    <div class="nav-links">
+      <a routerLink="/public-docs">Public Docs</a>
+      <a routerLink="/secure-docs">Secure Docs</a>
+      <a routerLink="/inapp-help">In-App Help</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <router-outlet />
+</main>
+
+<footer>
+  <p>
+    Powered by <a href="https://help.docsie.io" target="_blank" rel="noopener">Docsie</a> |
+    Angular {{ angularVersion }}
+  </p>
+</footer>
